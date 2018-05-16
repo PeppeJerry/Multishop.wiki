@@ -1,11 +1,11 @@
 # Products
-|id          |name           |description |
-|------------|---------------|------------|
-|**smallint**|**varchar(30)**|  **text**  |
+|     id     |      nam      |description |      price     |
+|------------|---------------|------------|----------------|
+|**smallint**|**varchar(30)**|  **text**  |**decimal(5,2)**|
 
 # Categories
 
-|id          |name           |
+|     id     |     name      |
 |------------|---------------|
 |**smallint**|**varchar(30)**|
 
